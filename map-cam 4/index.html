@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202629">
+  <title>Miyathara — Water Bodies of Kazakhstan</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <header class="header">
+        <a class="brand" href="#home">
+          <img src="assets/brand-wave.svg" alt="" width="36" height="7">
+          <strong>MIYATHARA</strong>
+          <small data-text="tagline">Stories of Water: Worlds to Discover</small>
+        </a>
+        <nav data-label="siteInfo" aria-label="Site information">
+          <details class="language">
+            <summary aria-label="Language: ENG"><span>ENG</span> <img src="assets/language-arrow.svg" alt=""></summary>
+            <ul>
+              <li><button type="button" lang="en" data-language="en" aria-current="true">English</button></li>
+              <li><button type="button" lang="ru" data-language="ru">Русский</button></li>
+              <li><button type="button" lang="kk" data-language="kk">Қазақша</button></li>
+            </ul>
+          </details>
+          <button type="button" data-info="about" data-text="aboutLink">About</button>
+          <button type="button" data-info="guide" data-text="guideLink">How it works</button>
+        </nav>
+      </header>
+      <div class="hero-content">
+        <h1 id="hero-title"><em>Explore</em> the Kazakhstan’s Water <em>Bodies</em></h1>
+        <a class="map-link" data-text="mapLink" href="#map">Go to map</a>
+      </div>
+    </section>
+    <section id="map" class="map-section" data-label="mapLabel" aria-label="Map of Kazakhstan’s water bodies">
+      <header class="map-header"><a href="#home" class="back" data-label="back" aria-label="Back to the top"><img src="assets/back.svg" alt=""></a></header>
+      <div class="map-layout">
+        <div class="map-viewport" id="viewport">
+          <div class="map-world" id="world">
+            <img class="world-art" src="assets/map.svg" alt="" draggable="false">
+          </div>
+          <article class="lake-card" id="lake-card" aria-labelledby="lake-title" hidden></article>
+          <div class="zoom" data-label="zoom" aria-label="Map zoom">
+            <button type="button" id="zoom-in" data-label="zoomIn" aria-label="Zoom in"><img src="assets/zoom-in.svg" alt=""></button>
+            <button type="button" id="zoom-out" data-label="zoomOut" aria-label="Zoom out"><img src="assets/zoom-out.svg" alt=""></button>
+          </div>
+        </div>
+        <aside class="panel" id="panel" data-label="waterBodies" aria-label="Water bodies">
+          <div class="panel-inner" id="panel-inner"></div>
+          <button class="panel-toggle" id="panel-toggle" aria-label="Collapse lake list" aria-controls="panel-inner" aria-expanded="true"><img src="assets/panel-arrow.svg" alt=""><img src="assets/panel-arrow-muted.svg" alt=""></button>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <dialog class="info" id="information" aria-labelledby="info-title">
+    <div class="info-card">
+      <button class="close-info" data-label="close" type="button" aria-label="Close"><img src="assets/guide-close.svg" alt=""></button>
+      <h2 id="info-title"></h2>
+      <div id="info-text"></div>
+    </div>
+  </dialog>
+</body>
+</html>
